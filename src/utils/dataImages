@@ -1,0 +1,59 @@
+
+export const dataImages = [
+  {
+    src: 'heartCirculation.jpg',
+    alt: 'heart-circulation',
+    title: 'Heart & Circulation',
+    url: '/teas-category/heart-and-circulation',
+  },
+  
+  {
+    src: 'energyFocus.jpg',
+    alt: 'energy-focus',
+    title: 'Energy & Focus',
+    url: '/teas-category/energy-and-focus',
+  },
+
+  {
+    src: 'detox.jpg',
+    alt: 'energy-focus',
+    title: 'Detox & Restore',
+    url: '/teas-category/detox-and-restore',
+  },
+
+  {
+    src: 'digestive.jpg',
+    alt: 'digestive',
+    title: 'Digestive Teas',
+    url: '/teas-category/digestive',
+  },
+
+  {
+    src: 'skinBeauty.jpg',
+    alt: 'skin-beauty',
+    title: 'Skin & Beauty',
+    url: '/teas-category/skin-and-beauty',
+  },
+
+  {
+    src: 'lossMetabolism.jpg',
+    aly: 'loss-metabolism',
+    title: 'Weight Loss & Metabolism',
+    url: '#',
+  },
+
+  {
+    src: 'relaxSleep.jpg',
+    alt: 'relax-sleep',
+    title: 'Relax & Sleep',
+    url: '/teas-category/relax-and-sleep',
+  },
+
+  {
+    src: 'selfStillness.jpg',
+    alt: 'heart-circulation',
+    title: 'Self & Stillness',
+    url: '/teas-category/self-and-stillness',
+  },
+
+]
